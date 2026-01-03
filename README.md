@@ -95,13 +95,3 @@ chatapp/
 - `user:online` - User connected
 - `user:offline` - User disconnected
 
-## License
-
-MIT
-
----
-
-For detailed documentation, see API_DOCS.md and QUICKSTART.md
-```
-
-This README is concise, covers all essential information, and gives users everything they need to understand and run the application.This README is concise, covers all essential information, and gives users everything they need to understand and run the application.
