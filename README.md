@@ -1,4 +1,3 @@
-I'll create a concise README for your SmartWinnr chat application:
 
 ```markdown
 # SmartWinnr - Real-time Chat Application
